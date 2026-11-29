@@ -4524,29 +4524,31 @@
   "url": "https://mesnard-immobilier.com/property/exceptionnel-au-bas-de-la-rue-du-vieux-cres-villa-de-type-provencal-sur-812-m2-millau-12-occitanie",
   "agence": "Mesnard maisons",
   "titre": "EXCEPTIONNEL AU BAS DE LA RUE DU VIEUX CRES VILLA DE TYPE PROVENCAL SUR 812 M2; MILLAU 12 (Occitanie).",
-  "prix": 415000,
-  "prix_initial": 415000,
+  "prix": 379000,
+  "prix_initial": 379000,
   "baisse_prix_pct": 0.0,
   "historique_prix": [
    {
-    "date": "21/10/2026",
-    "prix": 415000
+    "date": "29/11/2026",
+    "prix": 379000
    }
   ],
-  "surface": 45.0,
+  "surface": 1400.0,
   "terrain": null,
-  "prix_m2": 9222,
+  "prix_m2": 270,
   "dpe": "INCONNU",
-  "score": 0,
-  "score_v3": 2.1,
-  "marge_estimee_montant": -385405,
-  "marge_estimee_pct": -462.9,
-  "mots_detectes": "",
-  "nouvelle": true,
+  "score": 3,
+  "score_v3": 6.9,
+  "marge_estimee_montant": 1488292,
+  "marge_estimee_pct": 56.0,
+  "mots_detectes": "Prix canon 270 €/m²",
+  "nouvelle": false,
   "a_baisse": false,
-  "date_collecte": "2026-10-21 11:14",
+  "date_collecte": "2026-11-29 15:07",
   "localisation": "Millau",
-  "v": 10,
+  "secteur": "Périphérie Millau",
+  "type_bien": "maison",
+  "v": 11,
   "photos": [
    "https://mesnard-immobilier.gumlet.io/wp-content/uploads/2026/03/P1040309_307.jpg?compress=true&quality=80&w=1080&dpr=1",
    "https://mesnard-immobilier.gumlet.io/wp-content/uploads/2026/03/P1040224_222.jpg?compress=true&quality=80&w=1080&dpr=1",
@@ -5373,6 +5375,42 @@
    "https://assets.adaptimmo.com/photos-biens/12003/120033800_2.jpg?fit=crop&h=950&q=90&w=1400&s=a9a336652b7b90889097e446369a4065",
    "https://assets.adaptimmo.com/photos-biens/12003/120033800_3.jpg?fit=crop&h=950&q=90&w=1400&s=798cd9aa455a6292e98a852b089f5cc5",
    "https://assets.adaptimmo.com/photos-biens/12003/120033800_4.jpg?fit=crop&h=950&q=90&w=1400&s=4d8dd9e6918b2c12d37dcfcb25309d73"
+  ]
+ },
+ "https://mesnard-immobilier.com/property/ideal-investisseurs-345-000-euro-immeuble-avec-6-appartements-en-bon-etat-millau-12-occitanie": {
+  "url": "https://mesnard-immobilier.com/property/ideal-investisseurs-345-000-euro-immeuble-avec-6-appartements-en-bon-etat-millau-12-occitanie",
+  "agence": "Mesnard maisons",
+  "titre": "IDEAL INVESTISSEURS 345 000 €uro. IMMEUBLE AVEC 6 APPARTEMENTS EN BON ETAT; MILLAU 12 (Occitanie).",
+  "prix": 345000,
+  "prix_initial": 345000,
+  "baisse_prix_pct": 0.0,
+  "historique_prix": [
+   {
+    "date": "29/11/2026",
+    "prix": 345000
+   }
+  ],
+  "surface": 350.0,
+  "terrain": null,
+  "prix_m2": 985,
+  "dpe": "INCONNU",
+  "score": 13,
+  "score_v3": 6.2,
+  "marge_estimee_montant": 106560,
+  "marge_estimee_pct": 16.0,
+  "mots_detectes": "immeuble, opportunité, a rénover, Prix canon 985 €/m²",
+  "nouvelle": true,
+  "a_baisse": false,
+  "date_collecte": "2026-11-29 15:07",
+  "localisation": "Millau",
+  "secteur": "Périphérie Millau",
+  "type_bien": "immeuble",
+  "v": 11,
+  "photos": [
+   "https://mesnard-immobilier.gumlet.io/wp-content/uploads/2026/11/IMG_5174_73.jpg?compress=true&quality=80&w=1080&dpr=1",
+   "https://mesnard-immobilier.gumlet.io/wp-content/uploads/2026/11/IMG_5173_72.jpg?compress=true&quality=80&w=1080&dpr=1",
+   "https://mesnard-immobilier.gumlet.io/wp-content/uploads/2026/11/IMG_5172_71.jpg?compress=true&quality=80&w=1080&dpr=1",
+   "https://mesnard-immobilier.gumlet.io/wp-content/uploads/2026/11/IMG_5171_70.jpg?compress=true&quality=80&w=1080&dpr=1"
   ]
  }
 }
