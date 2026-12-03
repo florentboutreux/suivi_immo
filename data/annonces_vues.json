@@ -4306,7 +4306,7 @@
  "https://mesnard-immobilier.com/property/execptionnel-aguessac-villa-t5-sur-2400-m2-avec-deux-terrains-constructibles-de-1500-et-1900-m2-occitanie-12": {
   "url": "https://mesnard-immobilier.com/property/execptionnel-aguessac-villa-t5-sur-2400-m2-avec-deux-terrains-constructibles-de-1500-et-1900-m2-occitanie-12",
   "ignoree": true,
-  "v": 10
+  "v": 11
  },
  "https://www.iadfrance.fr/annonce/maison-vente-8-pieces-millau-163m2/r2138697": {
   "url": "https://www.iadfrance.fr/annonce/maison-vente-8-pieces-millau-163m2/r2138697",
@@ -5411,6 +5411,114 @@
    "https://mesnard-immobilier.gumlet.io/wp-content/uploads/2026/11/IMG_5173_72.jpg?compress=true&quality=80&w=1080&dpr=1",
    "https://mesnard-immobilier.gumlet.io/wp-content/uploads/2026/11/IMG_5172_71.jpg?compress=true&quality=80&w=1080&dpr=1",
    "https://mesnard-immobilier.gumlet.io/wp-content/uploads/2026/11/IMG_5171_70.jpg?compress=true&quality=80&w=1080&dpr=1"
+  ]
+ },
+ "https://www.roques-immobilier.com/vente/435-millau/appartement/10760-appartement-t3-renove-avec-grenier-et-cave-a-millau": {
+  "url": "https://www.roques-immobilier.com/vente/435-millau/appartement/10760-appartement-t3-renove-avec-grenier-et-cave-a-millau",
+  "agence": "Roques",
+  "titre": "Appartement 3 pièce(s) 2 chambre(s) 59.07 m²",
+  "prix": 149000,
+  "prix_initial": 149000,
+  "baisse_prix_pct": 0.0,
+  "historique_prix": [
+   {
+    "date": "03/12/2026",
+    "prix": 149000
+   }
+  ],
+  "surface": 59.07,
+  "terrain": null,
+  "prix_m2": 2522,
+  "dpe": "A",
+  "score": 7,
+  "score_v3": 4.5,
+  "marge_estimee_montant": -80003,
+  "marge_estimee_pct": -71.3,
+  "mots_detectes": "immeuble, grenier",
+  "nouvelle": true,
+  "a_baisse": false,
+  "date_collecte": "2026-12-03 06:18",
+  "localisation": "Millau",
+  "secteur": "Périphérie Millau",
+  "type_bien": "immeuble",
+  "v": 11,
+  "photos": [
+   "https://roquesimmobilie.staticlbi.com/1600xauto/images/biens/3/45a826648c1bb08127b9bb1608b3b53f/photo_3046575cd99bc57f78d30cfb7e5ffa46.jpg",
+   "https://roquesimmobilie.staticlbi.com/1600xauto/images/biens/3/45a826648c1bb08127b9bb1608b3b53f/photo_06f6fc5db5196d810729eca768342f2f.jpg",
+   "https://roquesimmobilie.staticlbi.com/1600xauto/images/biens/3/45a826648c1bb08127b9bb1608b3b53f/photo_3046575cd99bc57f78d30cfb7e5ffa46.jpg",
+   "https://roquesimmobilie.staticlbi.com/160xauto/images/biens/3/45a826648c1bb08127b9bb1608b3b53f/photo_3046575cd99bc57f78d30cfb7e5ffa46.jpg"
+  ]
+ },
+ "https://www.roques-immobilier.com/vente/435-millau/maison/9978-maison-bbc-158-m-avec-terrasse-90-m-sur-7770-m-terrain": {
+  "url": "https://www.roques-immobilier.com/vente/435-millau/maison/9978-maison-bbc-158-m-avec-terrasse-90-m-sur-7770-m-terrain",
+  "agence": "Roques",
+  "titre": "Maison 7 pièce(s) 4 chambre(s) 158 m²",
+  "prix": 378000,
+  "prix_initial": 378000,
+  "baisse_prix_pct": 0.0,
+  "historique_prix": [
+   {
+    "date": "03/12/2026",
+    "prix": 378000
+   }
+  ],
+  "surface": 158.0,
+  "terrain": null,
+  "prix_m2": 2392,
+  "dpe": "A",
+  "score": 2,
+  "score_v3": 3.0,
+  "marge_estimee_montant": -187356,
+  "marge_estimee_pct": -62.4,
+  "mots_detectes": "atelier",
+  "nouvelle": true,
+  "a_baisse": false,
+  "date_collecte": "2026-12-03 06:19",
+  "localisation": "Millau",
+  "secteur": "Périphérie Millau",
+  "type_bien": "grange",
+  "v": 11,
+  "photos": [
+   "https://roquesimmobilie.staticlbi.com/1600xauto/images/biens/3/3034db072f58c0beb000a878356f9e24/photo_c6ae4deb5ac83e4a9fe023128bcf52b2_Inc_0.jpg",
+   "https://roquesimmobilie.staticlbi.com/1600xauto/images/biens/3/3034db072f58c0beb000a878356f9e24/photo_2ef44ef0b6b2b667e02a78359be67d97.jpg",
+   "https://roquesimmobilie.staticlbi.com/1600xauto/images/biens/3/3034db072f58c0beb000a878356f9e24/photo_c6ae4deb5ac83e4a9fe023128bcf52b2_Inc_0.jpg",
+   "https://roquesimmobilie.staticlbi.com/160xauto/images/biens/3/3034db072f58c0beb000a878356f9e24/photo_c6ae4deb5ac83e4a9fe023128bcf52b2_Inc_0.jpg"
+  ]
+ },
+ "https://www.iadfrance.fr/annonce/maison-vente-7-pieces-millau-175m2/r2170656": {
+  "url": "https://www.iadfrance.fr/annonce/maison-vente-7-pieces-millau-175m2/r2170656",
+  "agence": "iad",
+  "titre": "Maison à vendre 7 pièces 175 m² Millau",
+  "prix": 280000,
+  "prix_initial": 280000,
+  "baisse_prix_pct": 0.0,
+  "historique_prix": [
+   {
+    "date": "03/12/2026",
+    "prix": 280000
+   }
+  ],
+  "surface": 175.0,
+  "terrain": null,
+  "prix_m2": 1600,
+  "dpe": "A",
+  "score": 6,
+  "score_v3": 4.0,
+  "marge_estimee_montant": -61310,
+  "marge_estimee_pct": -18.4,
+  "mots_detectes": "immeuble, atelier",
+  "nouvelle": true,
+  "a_baisse": false,
+  "date_collecte": "2026-12-03 06:19",
+  "localisation": "Millau",
+  "secteur": "Périphérie Millau",
+  "type_bien": "immeuble",
+  "v": 11,
+  "photos": [
+   "https://images.iadfrance.fr/property/broadcast/2026/11/30/01a22b9102f045505e864234e2c4de4e.jpg?format=auto&width=260",
+   "https://images.iadfrance.fr/property/broadcast/2026/11/30/01a22b910176cf51926956729ffe640d.jpg?format=auto&width=260",
+   "https://images.iadfrance.fr/property/broadcast/2026/09/08/01a07f6e4c75db2a63a0c697b02b186a.jpg?format=auto&width=300",
+   "https://images.iadfrance.fr/property/broadcast/2024/09/25/019227bb77a5410c848a3a82996fa267.jpg?format=auto&width=300"
   ]
  }
 }
