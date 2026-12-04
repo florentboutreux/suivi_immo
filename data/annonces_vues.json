@@ -4069,31 +4069,39 @@
  },
  "https://mesnard-immobilier.com/property/exceptionnel-vente-de-la-nue-propriete-du-moulin-de-corp-gorges-de-la-dourbie-millau-12-occitanie": {
   "url": "https://mesnard-immobilier.com/property/exceptionnel-vente-de-la-nue-propriete-du-moulin-de-corp-gorges-de-la-dourbie-millau-12-occitanie",
-  "agence": "Mesnard maisons",
+  "agence": "Mesnard apparts",
   "titre": "EXCEPTIONNEL; VENTE DE LA NUE PROPRIETE DU MOULIN DE CORP; GORGES DE LA DOURBIE. MILLAU 12 (Occitanie).",
   "prix": 450000,
   "prix_initial": 450000,
   "baisse_prix_pct": 0.0,
   "historique_prix": [
    {
-    "date": "12/10/2026",
+    "date": "04/12/2026",
     "prix": 450000
    }
   ],
-  "surface": 150.0,
+  "surface": 118.0,
   "terrain": null,
-  "prix_m2": 3000,
+  "prix_m2": 3813,
   "dpe": "INCONNU",
   "score": 0,
-  "score_v3": 2.1,
-  "marge_estimee_montant": -291150,
-  "marge_estimee_pct": -104.9,
+  "score_v3": 2.2,
+  "marge_estimee_montant": -317100,
+  "marge_estimee_pct": -141.4,
   "mots_detectes": "",
   "nouvelle": false,
   "a_baisse": false,
-  "date_collecte": "2026-10-12 11:23",
+  "date_collecte": "2026-12-04 14:23",
   "localisation": "Millau",
-  "v": 10
+  "secteur": "Périphérie Millau",
+  "type_bien": "appartement",
+  "v": 11,
+  "photos": [
+   "https://mesnard-immobilier.gumlet.io/wp-content/uploads/2025/04/IMG_0790_28.jpg?compress=true&quality=80&w=1080&dpr=1",
+   "https://mesnard-immobilier.gumlet.io/wp-content/uploads/2025/04/IMG_0791_29.jpg?compress=true&quality=80&w=1080&dpr=1",
+   "https://mesnard-immobilier.gumlet.io/wp-content/uploads/2025/04/IMG_0795_33.jpg?compress=true&quality=80&w=1080&dpr=1",
+   "https://mesnard-immobilier.gumlet.io/wp-content/uploads/2025/04/IMG_0805_42.jpg?compress=true&quality=80&w=1080&dpr=1"
+  ]
  },
  "https://www.sga-immobilier.com/fr/annonce/vente-appartement-millau-p-r7-120033765.html": {
   "url": "https://www.sga-immobilier.com/fr/annonce/vente-appartement-millau-p-r7-120033765.html",
@@ -5519,6 +5527,42 @@
    "https://images.iadfrance.fr/property/broadcast/2026/11/30/01a22b910176cf51926956729ffe640d.jpg?format=auto&width=260",
    "https://images.iadfrance.fr/property/broadcast/2026/09/08/01a07f6e4c75db2a63a0c697b02b186a.jpg?format=auto&width=300",
    "https://images.iadfrance.fr/property/broadcast/2024/09/25/019227bb77a5410c848a3a82996fa267.jpg?format=auto&width=300"
+  ]
+ },
+ "https://www.iadfrance.fr/annonce/maison-vente-7-pieces-millau-122m2/r1981265": {
+  "url": "https://www.iadfrance.fr/annonce/maison-vente-7-pieces-millau-122m2/r1981265",
+  "agence": "iad",
+  "titre": "Maison à vendre 7 pièces 122 m² Millau",
+  "prix": 158000,
+  "prix_initial": 158000,
+  "baisse_prix_pct": 0.0,
+  "historique_prix": [
+   {
+    "date": "04/12/2026",
+    "prix": 158000
+   }
+  ],
+  "surface": 122.0,
+  "terrain": 320.0,
+  "prix_m2": 1295,
+  "dpe": "E",
+  "score": 9,
+  "score_v3": 4.3,
+  "marge_estimee_montant": -4516,
+  "marge_estimee_pct": -1.9,
+  "mots_detectes": "immeuble, à rénover, travaux",
+  "nouvelle": true,
+  "a_baisse": false,
+  "date_collecte": "2026-12-04 14:23",
+  "localisation": "Millau",
+  "secteur": "Périphérie Millau",
+  "type_bien": "immeuble",
+  "v": 11,
+  "photos": [
+   "https://images.iadfrance.fr/property/broadcast/2026/03/24/019d207e7fb606ea80145cc44fe068a1.jpg?format=auto&width=390",
+   "https://images.iadfrance.fr/property/broadcast/2026/03/24/019d20825fe1ed9e44849753e44d8f90.jpg?format=auto&width=260",
+   "https://images.iadfrance.fr/property/broadcast/2026/03/24/019d2082d7b2f088a33c6c978d35203d.jpg?format=auto&width=260",
+   "https://images.iadfrance.fr/property/broadcast/2026/11/30/01a22b9102f045505e864234e2c4de4e.jpg?format=auto&width=300"
   ]
  }
 }
