@@ -4142,7 +4142,7 @@
  "https://mesnard-immobilier.com/property/ideal-promotion-immobiliere-immeuble-ivry-sur-seine-94200-val-de-marne": {
   "url": "https://mesnard-immobilier.com/property/ideal-promotion-immobiliere-immeuble-ivry-sur-seine-94200-val-de-marne",
   "ignoree": true,
-  "v": 10
+  "v": 11
  },
  "https://mesnard-immobilier.com/property/jasse-de-80-m2-a-renover-sur-le-causse-du-larzac-la-cavalerie-50000-euro-12-occitanie": {
   "url": "https://mesnard-immobilier.com/property/jasse-de-80-m2-a-renover-sur-le-causse-du-larzac-la-cavalerie-50000-euro-12-occitanie",
@@ -5563,6 +5563,42 @@
    "https://images.iadfrance.fr/property/broadcast/2026/03/24/019d20825fe1ed9e44849753e44d8f90.jpg?format=auto&width=260",
    "https://images.iadfrance.fr/property/broadcast/2026/03/24/019d2082d7b2f088a33c6c978d35203d.jpg?format=auto&width=260",
    "https://images.iadfrance.fr/property/broadcast/2026/11/30/01a22b9102f045505e864234e2c4de4e.jpg?format=auto&width=300"
+  ]
+ },
+ "https://www.jmb-immobilier.com/vente-appartement-2pieces-millau-TAPP100098": {
+  "url": "https://www.jmb-immobilier.com/vente-appartement-2pieces-millau-TAPP100098",
+  "agence": "JMB",
+  "titre": "",
+  "prix": 115000,
+  "prix_initial": 115000,
+  "baisse_prix_pct": 0.0,
+  "historique_prix": [
+   {
+    "date": "05/12/2026",
+    "prix": 115000
+   }
+  ],
+  "surface": 46.0,
+  "terrain": null,
+  "prix_m2": 2500,
+  "dpe": "INCONNU",
+  "score": 10,
+  "score_v3": 4.5,
+  "marge_estimee_montant": -61880,
+  "marge_estimee_pct": -70.8,
+  "mots_detectes": "immeuble, grenier, opportunité",
+  "nouvelle": true,
+  "a_baisse": false,
+  "date_collecte": "2026-12-05 15:15",
+  "localisation": "Millau",
+  "secteur": "Périphérie Millau",
+  "type_bien": "immeuble",
+  "v": 11,
+  "photos": [
+   "https://www.jmb-immobilier.com/photobox/ftb_JMB_jun/transaction/photo/download_1-9493516202216735728.jpg",
+   "https://www.jmb-immobilier.com/photobox/ftb_JMB_jun/transaction/photo/feffc591-4fc5-4929-8732-9c33c985fcc9-5495585152816635540.jpg",
+   "https://www.jmb-immobilier.com/photobox/ftb_JMB_jun/transaction/photo/download-9454301840488733882.jpg",
+   "https://www.jmb-immobilier.com/photobox/ftb_JMB_jun/transaction/photo/download_2-1748741288359486237.jpg"
   ]
  }
 }
