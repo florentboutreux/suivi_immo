@@ -5674,5 +5674,77 @@
    "https://www.jmb-immobilier.com/photobox/ftb_JMB_jun/transaction/photo/90-IMG_3673-15682154082661704792.jpg",
    "https://www.jmb-immobilier.com/photobox/ftb_JMB_jun/transaction/photo/90-IMG_3685-4872741779612865978.jpg"
   ]
+ },
+ "https://www.jmb-immobilier.com/vente-appartement-3pieces-millau-TAPP100101": {
+  "url": "https://www.jmb-immobilier.com/vente-appartement-3pieces-millau-TAPP100101",
+  "agence": "JMB",
+  "titre": "",
+  "prix": 80000,
+  "prix_initial": 80000,
+  "baisse_prix_pct": 0.0,
+  "historique_prix": [
+   {
+    "date": "12/12/2026",
+    "prix": 80000
+   }
+  ],
+  "surface": null,
+  "terrain": null,
+  "prix_m2": null,
+  "dpe": "A",
+  "score": 7,
+  "score_v3": 7.0,
+  "marge_estimee_montant": 0,
+  "marge_estimee_pct": 0.0,
+  "mots_detectes": "immeuble, à rénover",
+  "nouvelle": true,
+  "a_baisse": false,
+  "date_collecte": "2026-12-12 21:38",
+  "localisation": "Millau",
+  "secteur": "Périphérie Millau",
+  "type_bien": "immeuble",
+  "v": 11,
+  "photos": [
+   "https://www.jmb-immobilier.com/photobox/ftb_JMB_jun/transaction/photo/IMG_3601_eclaircie-14645785924156417004.jpg",
+   "https://www.jmb-immobilier.com/photobox/ftb_JMB_jun/transaction/photo/IMG_3602_eclaircie-882266790352958662.jpg",
+   "https://www.jmb-immobilier.com/photobox/ftb_JMB_jun/transaction/photo/IMG_3605_eclaircie-16638077623061519831.jpg",
+   "https://www.jmb-immobilier.com/photobox/ftb_JMB_jun/transaction/photo/IMG_3600_eclaircie-10853305658940949668.jpg"
+  ]
+ },
+ "https://www.jmb-immobilier.com/vente-appartement-3pieces-millau-TAPP100100": {
+  "url": "https://www.jmb-immobilier.com/vente-appartement-3pieces-millau-TAPP100100",
+  "agence": "JMB",
+  "titre": "",
+  "prix": 129000,
+  "prix_initial": 129000,
+  "baisse_prix_pct": 0.0,
+  "historique_prix": [
+   {
+    "date": "12/12/2026",
+    "prix": 129000
+   }
+  ],
+  "surface": 72.0,
+  "terrain": null,
+  "prix_m2": 1791,
+  "dpe": "INCONNU",
+  "score": 0,
+  "score_v3": 2.7,
+  "marge_estimee_montant": -41508,
+  "marge_estimee_pct": -30.3,
+  "mots_detectes": "",
+  "nouvelle": true,
+  "a_baisse": false,
+  "date_collecte": "2026-12-12 21:38",
+  "localisation": "Millau",
+  "secteur": "Périphérie Millau",
+  "type_bien": "appartement",
+  "v": 11,
+  "photos": [
+   "https://www.jmb-immobilier.com/photobox/ftb_JMB_jun/transaction/photo/90-IMG_3742-2513900966708376481.jpg",
+   "https://www.jmb-immobilier.com/photobox/ftb_JMB_jun/transaction/photo/IMG_3747-8385562481341799911.jpg",
+   "https://www.jmb-immobilier.com/photobox/ftb_JMB_jun/transaction/photo/90-IMG_3749-955796895494451605.jpg",
+   "https://www.jmb-immobilier.com/photobox/ftb_JMB_jun/transaction/photo/IMG_3758-5747828812900222558.jpg"
+  ]
  }
 }
