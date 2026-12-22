@@ -5890,5 +5890,41 @@
    "https://images.iadfrance.fr/property/broadcast/2025/09/04/019914cccdb0d97282c80adccdd3af47.jpg?format=auto&width=260",
    "https://images.iadfrance.fr/property/broadcast/2026/05/30/019e767b7343c5ddbd234dc283880266.jpg?format=auto&width=300"
   ]
+ },
+ "https://www.sga-immobilier.com/fr/annonce/vente-maison-millau-p-r7-120033808.html": {
+  "url": "https://www.sga-immobilier.com/fr/annonce/vente-maison-millau-p-r7-120033808.html",
+  "agence": "SGA",
+  "titre": "Maison 6 pièces, 136m²\nen vente à Millau\n196 100 € *",
+  "prix": 196100,
+  "prix_initial": 196100,
+  "baisse_prix_pct": 0.0,
+  "historique_prix": [
+   {
+    "date": "22/12/2026",
+    "prix": 196100
+   }
+  ],
+  "surface": 136.0,
+  "terrain": null,
+  "prix_m2": 1441,
+  "dpe": "E",
+  "score": 4,
+  "score_v3": 2.5,
+  "marge_estimee_montant": -25697,
+  "marge_estimee_pct": -9.9,
+  "mots_detectes": "remise, travaux",
+  "nouvelle": true,
+  "a_baisse": false,
+  "date_collecte": "2026-12-22 13:32",
+  "localisation": "Millau",
+  "secteur": "Périphérie Millau",
+  "type_bien": "grange",
+  "v": 11,
+  "photos": [
+   "https://assets.adaptimmo.com/photos-biens/12003/120033808_1.jpg?fit=crop&h=950&q=90&w=1400&s=d54e00ba57d8a2cc10e20ad204522aea",
+   "https://assets.adaptimmo.com/photos-biens/12003/120033808_2.jpg?fit=crop&h=950&q=90&w=1400&s=682e06c400d52c4a2ea7384deb6375a6",
+   "https://assets.adaptimmo.com/photos-biens/12003/120033808_3.jpg?fit=crop&h=950&q=90&w=1400&s=a61bfdec1e3acd5b5ab9bc514bc1e9e9",
+   "https://assets.adaptimmo.com/photos-biens/12003/120033808_4.jpg?fit=crop&h=950&q=90&w=1400&s=6d51fe28d16eecc27b50170ec9ffeb47"
+  ]
  }
 }
