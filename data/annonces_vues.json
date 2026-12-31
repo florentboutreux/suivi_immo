@@ -5926,5 +5926,41 @@
    "https://assets.adaptimmo.com/photos-biens/12003/120033808_3.jpg?fit=crop&h=950&q=90&w=1400&s=a61bfdec1e3acd5b5ab9bc514bc1e9e9",
    "https://assets.adaptimmo.com/photos-biens/12003/120033808_4.jpg?fit=crop&h=950&q=90&w=1400&s=6d51fe28d16eecc27b50170ec9ffeb47"
   ]
+ },
+ "https://www.iadfrance.fr/annonce/maison-vente-8-pieces-millau-155m2/r2186282": {
+  "url": "https://www.iadfrance.fr/annonce/maison-vente-8-pieces-millau-155m2/r2186282",
+  "agence": "iad",
+  "titre": "Maison à vendre 8 pièces 155 m² Millau",
+  "prix": 235000,
+  "prix_initial": 235000,
+  "baisse_prix_pct": 0.0,
+  "historique_prix": [
+   {
+    "date": "31/12/2026",
+    "prix": 235000
+   }
+  ],
+  "surface": 155.0,
+  "terrain": 300.0,
+  "prix_m2": 1516,
+  "dpe": "E",
+  "score": 8,
+  "score_v3": 4.0,
+  "marge_estimee_montant": -40970,
+  "marge_estimee_pct": -13.9,
+  "mots_detectes": "immeuble, remise, travaux",
+  "nouvelle": true,
+  "a_baisse": false,
+  "date_collecte": "2026-12-31 13:57",
+  "localisation": "Millau",
+  "secteur": "Périphérie Millau",
+  "type_bien": "immeuble",
+  "v": 11,
+  "photos": [
+   "https://images.iadfrance.fr/property/broadcast/2026/12/30/01a2c76fc28c662061c4cd9b7b38765e.jpg?format=auto&width=390",
+   "https://images.iadfrance.fr/property/broadcast/2026/12/29/01a2c28f27b0c0194baa1abe0438857b.jpg?format=auto&width=260",
+   "https://images.iadfrance.fr/property/broadcast/2026/12/29/01a2c2900a34f4d4f62107ccc552fafe.jpg?format=auto&width=260",
+   "https://images.iadfrance.fr/property/broadcast/2026/11/30/01a22b9102f045505e864234e2c4de4e.jpg?format=auto&width=300"
+  ]
  }
 }
